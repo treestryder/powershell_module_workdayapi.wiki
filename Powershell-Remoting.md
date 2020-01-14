@@ -50,6 +50,6 @@ This example shows how to create a remoting configuration for setting and testin
     }
 
     $NewCredential = Get-Credential 'Username@Instance'
-    Set-RemoteWorkdayApiCredential -ComputerName remoteComputer -ConfigurationName WorkdayApiConfiguration -Credential $NewCredential
+    Set-RemoteWorkdayApiCredential -ComputerName remoteComputer -ConfigurationName WorkdayApiConfiguration -NewCredential $NewCredential
 
 
