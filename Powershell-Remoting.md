@@ -11,7 +11,7 @@ Though ordinary Powershell Remoting can be used to access the WorkdayAPI module,
 
 # Create a full-access remote configuration.
 
-The Sddl below makes this available to all local administrators. Instead, use the parameter "-ShowSecurityDescriptorUI" to display a security dialog. Add the users and grant them "Invoke" rights.
+The Sddl below makes this available to all local administrators. To instead display a security dialog, use the parameter "-ShowSecurityDescriptorUI". Through this dialog, add the users and grant them "Invoke" rights.
 
     $Credential = [PSCredential]::new("$env:COMPUTERNAME\$Username", $Password) # Username and Password from above
     New-PSSessionConfigurationFile -ModulesToImport WorkdayApi -LanguageMode ConstrainedLanguage -SessionType Default -Path "$env:TEMP\WorkdayApi.pssc"
